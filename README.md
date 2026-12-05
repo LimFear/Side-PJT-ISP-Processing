@@ -23,14 +23,4 @@ Verilog RTL, Python 기준 모델, 자동 비교 테스트벤치를 관리할 �
 - Quartus 평가: RAW 재생+BLC 연결 58 ALM/54 registers, 50 MHz 가상 I/O 조건에서 타이밍 통과. 보드 실기 검증은 별도.
 - 카메라 예제: 독립 재빌드와 SOF 생성 성공. 타이밍 위반이 남아 있으며 새 SOF의 실기 동작은 미검증.
 
-현재 구현은 작업 공간의 `ISP_to_RP_Codex_Handoff/`와 `bringup/`에 있으며,
-이 `github/` 저장소에는 아직 구현 소스가 포함되지 않았다.
-작업 공간 루트에서 다음 명령으로 검증한다.
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\ISP_to_RP_Codex_Handoff\scripts\run-blc.ps1
-```
-
-실행 안내: `ISP_to_RP_Codex_Handoff/docs/RAW_BLC_MILESTONE.md`.
-측정값: `ISP_to_RP_Codex_Handoff/results/blc/manifest.json`과 원시 CSV/로그.
 HPS 제어, 전체 ISP, Raspberry Pi 차선 검출은 후속 개발 범위다.
